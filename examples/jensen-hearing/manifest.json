@@ -1,0 +1,125 @@
+{
+  "createdAt": "2026-12-04T08:42:44.414Z",
+  "status": "generated",
+  "version": "0.6.0",
+  "backend": "cpu",
+  "requestedBackend": "cpu",
+  "browserError": null,
+  "componentTag": "pocketworld-jensen-hearing-heavy-bench-629c5a12",
+  "title": "镜头围住的那一秒 · 微缩摆件",
+  "selectedVariant": "final",
+  "grid": 144,
+  "fps": 60,
+  "seconds": 6,
+  "alphaProbe": {
+    "empty": 6060,
+    "solid": 14676
+  },
+  "artifacts": {
+    "component": {
+      "file": "component.js",
+      "example": "embed.html",
+      "tagName": "pocketworld-jensen-hearing-heavy-bench-629c5a12",
+      "alpha": true
+    },
+    "video": {
+      "file": "loop.mp4",
+      "fps": 60,
+      "frames": 360,
+      "seconds": 6,
+      "width": 432,
+      "height": 432,
+      "alpha": false
+    },
+    "gif": {
+      "file": "loop.gif",
+      "fps": 20,
+      "seconds": 6,
+      "width": 432,
+      "height": 432,
+      "alpha": "binary"
+    }
+  },
+  "files": {
+    "README.txt": {
+      "bytes": 344,
+      "sha256": "9ce1a7e08ac0824796742daca14a6cb4f9555fc3aacf91c21f339a14319cfe0f"
+    },
+    "app.js": {
+      "bytes": 7184,
+      "sha256": "0c4cbeae349c932d4f56f43796d201bcbb1856b578e4ccc87fe4f71deb5ff917"
+    },
+    "component-module.js": {
+      "bytes": 3235,
+      "sha256": "5f4d714f723d093515090ff99f4f831909ddf4790c4cc7fe0ef53562877a0906"
+    },
+    "component.js": {
+      "bytes": 70158,
+      "sha256": "03fc9240927c7fac8c8cd4607592e40bd10abf25c646534c03dfe5c5919baf89"
+    },
+    "embed.html": {
+      "bytes": 535,
+      "sha256": "4ba4c2940b6939ee8c10481f4043e2231035de3ab2e486139141097ad912daf1"
+    },
+    "engine/math.js": {
+      "bytes": 1172,
+      "sha256": "53dcc9e8d253c43be118dd9cbc3ddc558466968bd28fd90ad5a60f4ed9bfecc7"
+    },
+    "engine/mesh.js": {
+      "bytes": 2599,
+      "sha256": "ee9f44aac08a72e7a0d9b14f2dfa64b2bfee7f0f92b7a3c6e36c5c95354fad43"
+    },
+    "engine/pixels.js": {
+      "bytes": 1829,
+      "sha256": "e1f060653451f507bb10b8c1682544d4585712a9f4ece788e427759f72f289c1"
+    },
+    "engine/renderer.js": {
+      "bytes": 6290,
+      "sha256": "bd093dbbb8e4567e086c6571c324e004e97ba9bdf9933f0c45bdf0494d612e65"
+    },
+    "engine/software.js": {
+      "bytes": 4480,
+      "sha256": "d6c45b148d66f616f640f4afd4cd23394ea51c1b7b7b0188b888b160ff1043c2"
+    },
+    "flash-still-720.png": {
+      "bytes": 15143,
+      "sha256": "6d8cc938ad518e563c9d62c7c1af581895aa20d0c563715871f06bc87cc72a21"
+    },
+    "index.html": {
+      "bytes": 80632,
+      "sha256": "8443e018d0361e7cb3c79fc49e4fe512221c001e9942ef505722b47c729884fb"
+    },
+    "loop.gif": {
+      "bytes": 2085831,
+      "sha256": "de0e0d3c00dff6a1663a69945028ce729219ab0c90942e999bec9097780aa756"
+    },
+    "loop.mp4": {
+      "bytes": 261260,
+      "sha256": "43edbb7e0c7142a73c0b47288eb242e18823e50dec939069e279dcbbd5600904"
+    },
+    "poster-720.png": {
+      "bytes": 15007,
+      "sha256": "690fae987bd5d667a2fc1b6181d141ae77322fab5f591a73ad0e0179d6fea785"
+    },
+    "poster.png": {
+      "bytes": 8186,
+      "sha256": "31b45741c89717ea6f1e9ff9b2547d5a73457477ea16f192fdeddc320e649b0a"
+    },
+    "scenes/current/ART_DIRECTION.md": {
+      "bytes": 731,
+      "sha256": "90bee7dc7968e1189c3368a39226604cef8fe607b7e1481cba7c1c50b8ea8f4a"
+    },
+    "scenes/current/delivery.json": {
+      "bytes": 370,
+      "sha256": "9e5aefdc0c897970f49602c7d0e5535eccb550761e31c57a48a0a72dea9243f2"
+    },
+    "scenes/current/scene.js": {
+      "bytes": 16432,
+      "sha256": "7a49c7098ca90b5ba51374d07a10e5d7240481ba0a9b77d56e67cce6587b4dcb"
+    },
+    "使用说明.md": {
+      "bytes": 1378,
+      "sha256": "acf755848cb833bf391d39ef8b9f97271543775ea8a02bef62f55b6646faf558"
+    }
+  }
+}
